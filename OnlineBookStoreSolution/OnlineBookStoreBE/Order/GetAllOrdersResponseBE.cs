@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace OnlineBookStoreBE.Order
+{
+    public class GetAllOrdersResponseBE : BaseResponseBE
+    {
+        //O.ORDERID,O.ORDERDATE,B.BOOKTITLE,B.BOOKPRICE,P.QUANTITY,O.TOTAL,S.SUPPLIERNAME,O.ORDERSTATUS
+        public int OrderID { get; set; }
+        public string OrderDate { get; set; }
+        public string BookTitle { get; set; }
+        public double BookPrice { get; set; }
+        public int Quantity { get; set; }
+        public double Total { get; set; }
+        public string SupplierName { get; set; }
+        public string OrderStatus { get; set; }
+    }
+}

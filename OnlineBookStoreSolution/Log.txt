@@ -1,0 +1,62 @@
+Time:13-39-2025 08:39:02 PM
+----------------------------------------------------------
+Message:Procedure or function 'USP_GET_AUTHENTICATEADMIN' expects parameter '@ADMINNAME', which was not supplied.
+
+Time:13-41-2025 08:41:02 PM
+----------------------------------------------------------
+Message:Procedure or function 'USP_GET_AUTHENTICATEADMIN' expects parameter '@ADMINNAME', which was not supplied.
+
+Time:13-44-2025 08:44:02 PM
+----------------------------------------------------------
+Message:An SqlParameter with ParameterName '@ADNIMID' is not contained by this SqlParameterCollection.
+
+Time:14-42-2025 10:42:11 AM
+----------------------------------------------------------
+Message:Procedure or function USP_UDT_ORDERSTATUS has too many arguments specified.
+
+Time:14-00-2025 12:00:00 PM
+----------------------------------------------------------
+Message:String or binary data would be truncated in table 'OnlineBookStoreDB.dbo.ORDERS', column 'ORDERSTATUS'. Truncated value: 'out for de'.
+The statement has been terminated.
+
+Time:16-23-2025 09:23:31 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-23-2025 09:23:36 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-23-2025 09:23:39 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-23-2025 09:23:40 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-23-2025 09:23:45 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-32-2025 09:32:41 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-32-2025 09:32:43 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-35-2025 09:35:00 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-39-2025 09:39:45 AM
+----------------------------------------------------------
+Message:Object cannot be cast from DBNull to other types.
+
+Time:16-55-2025 09:55:54 AM
+----------------------------------------------------------
+Message:Violation of UNIQUE KEY constraint 'UQ__CUSTOMER__43F9713E3FEBA595'. Cannot insert duplicate key in object 'dbo.CUSTOMER'. The duplicate key value is ().
+The statement has been terminated.
+

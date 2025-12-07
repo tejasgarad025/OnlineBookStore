@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9AE7D84B-F5F7-40CA-B78D-749E9DEBB945}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OnlineBookStoreBE</RootNamespace>
+    <AssemblyName>OnlineBookStoreBE</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AuthenticateUser\AuthenticateAdminRequestBE.cs" />
+    <Compile Include="AuthenticateUser\AuthenticateAdminResponseBE.cs" />
+    <Compile Include="AuthenticateUser\AuthenticateUserRequestBE.cs" />
+    <Compile Include="AuthenticateUser\AuthenticateUserResponseBE.cs" />
+    <Compile Include="AuthenticateUser\ActivateUserRequestBE.cs" />
+    <Compile Include="BaseRequestBE.cs" />
+    <Compile Include="BaseResponseBE.cs" />
+    <Compile Include="Books\DeleteBookSupplierRequestBE.cs" />
+    <Compile Include="Books\DeleteBookSupplierResponseBE.cs" />
+    <Compile Include="Books\GetAllBookRequestBE.cs" />
+    <Compile Include="Books\GetAllBookResponseBE.cs" />
+    <Compile Include="Books\GetBookRequestBE.cs" />
+    <Compile Include="Books\GetBookResponseBE.cs" />
+    <Compile Include="Books\UpdateBookSupplierRequestBE.cs" />
+    <Compile Include="Books\UpdateBookSupplierResponseBE.cs" />
+    <Compile Include="Cart\DeleteCartItemRequestBE.cs" />
+    <Compile Include="Cart\DeleteCartItemResponseBE.cs" />
+    <Compile Include="Cart\GetAllCartDetailsRequestBE.cs" />
+    <Compile Include="Cart\GetAllCartDetailsResponseBE.cs" />
+    <Compile Include="Cart\InsertCartRequestBE.cs" />
+    <Compile Include="Cart\InsertCartResponseBE.cs" />
+    <Compile Include="Cart\UpdateCartBookValueRequestBE.cs" />
+    <Compile Include="Cart\UpdateCartBookValueResponseBE.cs" />
+    <Compile Include="Category\GetAllCategoriesResponseBE.cs" />
+    <Compile Include="Customer\GetAllCustomerResponseBE.cs" />
+    <Compile Include="Customer\InsertCustomerRequestBE.cs" />
+    <Compile Include="Customer\InsertCustomerResponseBE.cs" />
+    <Compile Include="Order\GetAllOrdersRequestBE.cs" />
+    <Compile Include="Order\GetAllOrdersResponseBE.cs" />
+    <Compile Include="Order\GetAllorderStatusResponseBE.cs" />
+    <Compile Include="Order\GetOrderRequestBE.cs" />
+    <Compile Include="Order\GetOrderResponseBE.cs" />
+    <Compile Include="Order\GetSupplierOrderRequestBE.cs" />
+    <Compile Include="Order\GetSupplierOrderResponseBE.cs" />
+    <Compile Include="Order\InsertOrderRequestBE.cs" />
+    <Compile Include="Order\InsertOrderResponseBE.cs" />
+    <Compile Include="Order\UpdateOrderStatusRequestBE.cs" />
+    <Compile Include="Order\UpdateOrderStatusResponseBE.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Supplier\GetAllSupplierBookRequestBE.cs" />
+    <Compile Include="Supplier\GetAllSupplierBookResponseBE.cs" />
+    <Compile Include="Supplier\GetAllSupplierResponseBE.cs" />
+    <Compile Include="Supplier\InsertBookRequestBE.cs" />
+    <Compile Include="Supplier\InsertBookResponseBE.cs" />
+    <Compile Include="Supplier\InsertCategoryResponseBE.cs" />
+    <Compile Include="Supplier\InsertSupplierRequestBE.cs" />
+    <Compile Include="Supplier\InsertSupplierResponseBE.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Supplier\InsertCategoryRequestBE.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AuthenticateUser\ActivateUserResponseBE.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

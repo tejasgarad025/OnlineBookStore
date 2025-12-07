@@ -1,0 +1,5 @@
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreLogManager\bin\Debug\OnlineBookStoreLogManager.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreLogManager\bin\Debug\OnlineBookStoreLogManager.pdb
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreLogManager\obj\Debug\OnlineBookStoreLogManager.csprojResolveAssemblyReference.cache
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreLogManager\obj\Debug\OnlineBookStoreLogManager.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreLogManager\obj\Debug\OnlineBookStoreLogManager.pdb

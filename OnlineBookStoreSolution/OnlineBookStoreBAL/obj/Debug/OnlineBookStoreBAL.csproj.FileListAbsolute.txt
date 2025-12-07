@@ -1,0 +1,11 @@
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreBAL.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreBAL.pdb
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreBE.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreDAL.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreBE.pdb
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreDAL.pdb
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\obj\Debug\OnlineBookStoreBAL.csprojResolveAssemblyReference.cache
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\obj\Debug\OnlineBookStoreBAL.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\obj\Debug\OnlineBookStoreBAL.pdb
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreLogManager.dll
+D:\Tejas.Garad\OnlineBookStoreSolution\OnlineBookStoreBAL\bin\Debug\OnlineBookStoreLogManager.pdb
